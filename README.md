@@ -1,9 +1,15 @@
 # DriftArena - Futuristic Gaming & Racing Portal
 
+<div align="center">
+
+  <img src="image/rl.png" alt="DriftArena" width="220"/>
+
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B%20%7C%208.x-777bb4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
 [![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+</div>
 
 **Drift Arena** is a futuristic, neon-cyberpunk themed web portal built for gamers and racing enthusiasts. It offers an immersive gaming showcase featuring trending titles, upcoming releases, pre-registrations, media galleries, downloads, and an integrated administrative dashboard.
 
@@ -11,13 +17,13 @@
 
 ## Key Features
 
-- ** Cyberpunk & Neon UI:** Designed with high-energy neon aesthetics, glowing animations, custom gaming typography (*Orbitron* and *Audiowide*), dynamic particle backgrounds (`particles.js`), and embedded video banners.
-- ** Trending Games:** Dynamic showcase of the hottest racing and action titles with real-time descriptions and trailer previews.
-- ** Upcoming Releases & Pre-Registration:** Gamers can explore upcoming games and pre-register with instant modal/JSON feedback.
-- ** Try & Download:** Dedicated hub for gameplay previews, demo versions, and downloadable packages.
-- ** Media Gallery:** Interactive image and video gallery showcasing wallpapers, screenshots, and cinematic gaming clips.
-- ** Feedback & Community Reviews:** User rating and enquiry submission system.
-- ** Admin Dashboard:**
+- **Cyberpunk & Neon UI:** Designed with high-energy neon aesthetics, glowing animations, custom gaming typography (*Orbitron* and *Audiowide*), dynamic particle backgrounds (`particles.js`), and embedded video banners.
+- **Trending Games:** Dynamic showcase of the hottest racing and action titles with real-time descriptions and trailer previews.
+- **Upcoming Releases & Pre-Registration:** Gamers can explore upcoming games and pre-register with instant modal/JSON feedback.
+- **Try & Download:** Dedicated hub for gameplay previews, demo versions, and downloadable packages.
+- **Media Gallery:** Interactive image and video gallery showcasing wallpapers, screenshots, and cinematic gaming clips.
+- **Feedback & Community Reviews:** User rating and enquiry submission system.
+- **Admin Dashboard:**
   - Secure admin login (`admin.php`) and registration (`register_admin.php`).
   - Comprehensive user management with soft delete and restore capabilities (`manage_users.php`).
   - Customer enquiry management (`manage_enquiries.php`).
